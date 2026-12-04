@@ -7,12 +7,10 @@
 --   RightAlt + n/e/a/i/o/u -> n~ e' a' i' o' u'
 --   RightAlt + / -> upside-down ?     RightAlt + 1 -> upside-down !
 --   RightAlt + ' then a vowel -> dead-key accent (the macOS Option+e flow)
--- kb_options mirrors Omarchy's defaults; Caps Lock stays a Compose key.
 hl.config({
   input = {
     kb_layout = "us",
     kb_variant = "altgr-intl",
-    kb_options = "compose:caps,shift:both_capslock_cancel",
   },
 })
 
